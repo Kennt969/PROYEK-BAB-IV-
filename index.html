@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UMKM</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">Kent.Sando</div>
+
+    <nav id="navMenu" class="nav-menu">
+      <a href="#">Home</a>
+      <a href="#">Menu</a>
+      <a href="#">About</a>
+    </nav>
+
+    <div id="hamburger" class="hamburger">☰</div>
+
+    <div class="menu-card"></div>
+    <Button id="orderButton"></Button>
+
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Welcome</h1>
+      <p>Scroll ke bawah untuk lihat efek</p>
+    </section>
+
+    <section class="content">
+      <p style="margin-top: 1000px;">Scroll panjang di sini</p>
+    </section>
+
+  <section class="status">
+  <h2>Status Toko</h2>
+  <p id="statusToko"></p>
+</section>
+
+  <section class="order">
+    <h2>Form Pemesanan</h2>
+
+    <form id="orderForm">
+      <input type="text" id="nama" placeholder="Nama">
+      <input type="text" id="produk" placeholder="Produk">
+      <input type="text" id="jumlah" placeholder="Jumlah">
+
+      <button type="submit">Pesan</button>
+    </form>
+
+    <p id="formMessage"></p>
+  </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
